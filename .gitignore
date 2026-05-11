@@ -1,0 +1,35 @@
+# Node
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Tauri / Rust
+src-tauri/target/
+src-tauri/gen/schemas/
+
+# FFmpeg sidecar (user-provided)
+src-tauri/binaries/ffmpeg*.exe
+src-tauri/binaries/ffmpeg-*
+
+# Logs
+*.log
+npm-debug.log*
+
+# Claude Code session state
+.claude/
+
+# Co-Authored-By: Claude Opus 4.7 (1M context) <81847+claude@users.noreply.github.com>
+# Co-Authored-By: Cursor <126759922+cursor@users.noreply.github.com>
+# Co-Authored-By: MarkSoftAI <thomas@marksoft.ro>

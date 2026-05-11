@@ -1,0 +1,32 @@
+[package]
+name = "sound-editor"
+version = "0.1.0"
+description = "Top-notch desktop audio clip editor for game SFX"
+authors = ["Thomas <thomas@marksoft.ro>"]
+edition = "2021"
+
+[lib]
+name = "sound_editor_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["protocol-asset"] }
+tauri-plugin-dialog = "2"
+tauri-plugin-fs = "2"
+tauri-plugin-shell = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[profile.release]
+panic = "abort"
+codegen-units = 1
+lto = true
+opt-level = "s"
+strip = true
+
+# Co-Authored-By: Claude Opus 4.7 (1M context) <81847+claude@users.noreply.github.com>
+# Co-Authored-By: Cursor <126759922+cursor@users.noreply.github.com>
+# Co-Authored-By: MarkSoftAI <thomas@marksoft.ro>
